@@ -1,71 +1,133 @@
-# Privacy Policy for SimpleWorldTv
+# SimpleWorldTv – Privacy Policy, Terms of Service & Disclaimer
 
 **Effective Date:** March 23, 2026
 
-SimpleWorldTv ("we," "us," or "our") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and share information when you use our Android TV application.
+---
 
-## 1. Information We Collect
+# 1. Privacy Policy
 
-### 1.1 Information Collected Automatically
+SimpleWorldTv ("we," "us," or "our") is committed to protecting your privacy. This section explains how we collect, use, and share information when you use our application.
 
-To improve our service and provide a better user experience, we use **Google Analytics for Firebase** to collect certain information automatically.
+## 1.1 Information Collected Automatically
 
-This information may include:
+We use **Google Analytics for Firebase** to collect limited information in order to improve the app experience.
 
-* **App Usage Data:** Information about how you interact with the app, such as app launches, navigation (e.g., Channel Selection, History), and settings usage.
-* **Channel Performance Data:** Technical logs when a channel fails to load or play (including channel identifiers and error codes).
-* **Watch Duration:** Aggregated information about how long channels are viewed.
-* **Contextual Preferences:** The country selected within the app settings.
-* **Device and Technical Information:** Such as device model, operating system version, and approximate location derived from IP address.
+This may include:
 
-This data is collected in an aggregated and anonymized manner and is not used to directly identify individual users.
+* App usage data (navigation, panels, settings usage)
+* Channel performance data (errors, failed streams)
+* Watch duration (aggregated usage patterns)
+* Selected country within app settings
+* Device information (model, OS version)
+* Approximate location derived from IP address
 
-### 1.2 Information You Provide
+This data is collected in an aggregated manner and is not used to directly identify individual users.
 
-Our application does not require user registration. However:
+## 1.2 Information You Provide
 
-* **Support Communications:** If you contact us via email, we will use your email address solely to respond to your request.
+* If you contact us via email, we will use your email address only to respond to your request.
 
-## 2. How We Use Your Information
+## 1.3 How We Use Data
 
 We use collected data to:
 
-* Monitor and improve app performance and stability.
-* Detect, diagnose, and fix technical issues.
-* Understand general user behavior to enhance features and usability.
-* Ensure compliance with applicable platform policies (e.g., Google Play).
+* Improve app performance and stability
+* Detect and fix technical issues
+* Understand general usage patterns
+* Comply with platform requirements
 
-Our legal basis for processing this data is our legitimate interest in maintaining and improving the application.
+## 1.4 Third-Party Services
 
-## 3. Data Sharing and Third-Party Services
+We use Google Analytics for Firebase.
+More info: https://www.google.com/policies/privacy/partners/
 
-* **Google Analytics for Firebase:** Data is processed by Google. For more information, please visit:
-  https://www.google.com/policies/privacy/partners/
+We do not sell or rent your data.
 
-* **No Sale of Data:** We do not sell, trade, or rent your personal information to third parties.
+## 1.5 Data Retention
 
-## 4. Data Retention
+We retain data only as long as necessary for app improvement and analytics purposes.
 
-We retain collected data only for as long as necessary to fulfill the purposes described in this policy. Analytics data may be retained in aggregated form for longer periods.
+## 1.6 Your Choices
 
-## 5. Children's Privacy
+You can limit data collection by:
 
-Our application includes a "Child Lock" feature to help parents manage content access. We do not knowingly collect personal data from children. If you believe that a child has provided personal information, please contact us and we will take appropriate action.
+* Adjusting device-level privacy settings
+* Disabling personalized ads
+* Clearing app data or uninstalling the app
 
-## 6. Your Rights and Choices
+---
 
-You can limit or disable certain data collection by:
+# 2. Terms of Service
 
-* Adjusting privacy settings on your Android TV device
-* Disabling personalized ads in Google settings
-* Clearing app data or uninstalling the application
+By using SimpleWorldTv, you agree to the following terms.
 
-## 7. Changes to This Policy
+## 2.1 Service Description
 
-We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated effective date.
+SimpleWorldTv provides access to publicly available Free-To-Air (FTA) TV streams.
 
-## 8. Contact Us
+We do not host, upload, or control any content.
 
-If you have any questions about this Privacy Policy, please contact us:
+## 2.2 Content Ownership
+
+All content is provided by third-party sources.
+
+We do not guarantee:
+
+* Stream availability
+* Stream quality
+* Legal availability in your region
+
+## 2.3 User Responsibility
+
+You agree to:
+
+* Use the app only for lawful purposes
+* Comply with local laws and regulations
+
+## 2.4 No Warranty
+
+The app is provided "as is" without warranties.
+
+## 2.5 Limitation of Liability
+
+We are not responsible for:
+
+* Third-party content
+* Streaming issues
+* Any damages resulting from usage
+
+---
+
+# 3. Content Disclaimer
+
+SimpleWorldTv does not host or distribute any media content.
+
+All streams are publicly available from third-party sources.
+
+## Important Notes
+
+* We do not control or manage any streams
+* We do not verify licensing of external content
+* Availability may vary by region
+
+## Copyright
+
+If you are a rights holder and believe content should be removed:
+
+Please contact us and we will review the request.
+
+## User Responsibility
+
+Users are responsible for how they access and use content within the app.
+
+---
+
+# 4. Changes
+
+We may update this document from time to time. Changes will be reflected with an updated effective date.
+
+---
+
+# 5. Contact
 
 **Email:** [simpleworldtvapp@gmail.com](mailto:simpleworldtvapp@gmail.com)
